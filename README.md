@@ -7,7 +7,7 @@
 [![Latest Stable Release](https://img.shields.io/github/v/release/pkgforge-dev/osmin-AppImage)](https://github.com/pkgforge-dev/osmin-AppImage/releases/latest)
 
 <p align="center">
-  <img src="https://github.com/pkgforge-dev.png" width="128" />
+  <img src="https://raw.githubusercontent.com/janbar/osmin/refs/heads/master/gui/icons/osmin-128x128.png" width="128" />
 </p>
 
 | Latest Stable Release | Upstream URL |
